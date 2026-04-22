@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - CIA 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="nav">
+        <h1 class="logo">NFLIX</h1>
+        <button class="sign-in-btn">Sign In</button>
+    </nav>
+
+    <header class="main-bg">
+        <div class="main-content">
+            <h2>Unlimited movies, TV shows, and more.</h2>
+            <p>Watch anywhere. Cancel anytime.</p>
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+            
+            <form id="getStartedForm" class="email-form">
+                <input type="email" id="emailInput" placeholder="Email address" required>
+                <button type="submit">Get Started ></button>
+            </form>
+            <p id="errorMessage" class="error-msg"></p>
+        </div>
+    </header>
+
+    <section class="movie-section">
+        <h3>Trending Now</h3>
+        <div class="movie-grid">
+            <img src="https://i.pinimg.com/736x/03/46/ff/0346ff67b032426dc305611a6f986143.jpg" alt="Dhurandhar" class="movie-card">
+            <img src="https://i.pinimg.com/736x/1c/a5/0a/1ca50aacd03a855b411cb536fc22acbf.jpg" alt="Drive To Survive" class="movie-card">
+            <img src="https://i.pinimg.com/736x/6d/95/92/6d9592440f051f7affd997866c3a1a68.jpg" alt="Breaking Bad" class="movie-card">
+            <img src="https://i.pinimg.com/736x/4e/39/a1/4e39a1f72be3c9a68493097a73e69bb2.jpg" alt="Better Call Saul" class="movie-card">
+            <img src="https://i.pinimg.com/1200x/91/42/9f/91429f70e464f643b0be70428e469f4d.jpg" alt="F1: The Movie" class="movie-card">
+            <img src="https://i.pinimg.com/736x/0c/69/33/0c6933d093afc6a4bc7a44d93f3e45e6.jpg" alt="Suits" class="movie-card">
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <h3 class="freq-heading">Frequently Asked Questions</h3>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">What is Nflix? <span class="icon">+</span></button>
+                <div class="faq-answer">
+                    <p>Nelix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">How much does Nflix cost? <span class="icon">+</span></button>
+                <div class="faq-answer">
+                    <p>Watch Nflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+</html>
